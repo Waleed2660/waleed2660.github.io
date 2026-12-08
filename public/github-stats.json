@@ -31,11 +31,11 @@
     }
   ],
   "streak": {
-    "totalContributions": 4382,
+    "totalContributions": 4421,
     "since": "2017-03-25",
-    "currentStreak": 0,
-    "currentStreakStart": null,
-    "currentStreakEnd": null,
+    "currentStreak": 2,
+    "currentStreakStart": "2026-12-07",
+    "currentStreakEnd": "2026-12-08",
     "longestStreak": 57,
     "longestStreakStart": "2026-08-17",
     "longestStreakEnd": "2026-10-12"
