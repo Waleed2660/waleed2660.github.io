@@ -1,6 +1,6 @@
 {
   "followers": 13,
-  "public_repos": 19,
+  "public_repos": 20,
   "stars": 226,
   "repos": {
     "springboot-learning-kit": {
@@ -10,32 +10,32 @@
   },
   "languages": [
     {
+      "name": "JavaScript",
+      "percentage": 25
+    },
+    {
       "name": "Java",
-      "percentage": 29
+      "percentage": 25
     },
     {
       "name": "Python",
-      "percentage": 29
+      "percentage": 25
     },
     {
       "name": "TypeScript",
-      "percentage": 14
-    },
-    {
-      "name": "JavaScript",
-      "percentage": 14
+      "percentage": 12
     },
     {
       "name": "Go",
-      "percentage": 14
+      "percentage": 12
     }
   ],
   "streak": {
-    "totalContributions": 4460,
+    "totalContributions": 4470,
     "since": "2017-03-25",
     "currentStreak": 1,
-    "currentStreakStart": "2026-12-24",
-    "currentStreakEnd": "2026-12-24",
+    "currentStreakStart": "2026-12-26",
+    "currentStreakEnd": "2026-12-26",
     "longestStreak": 57,
     "longestStreakStart": "2026-08-17",
     "longestStreakEnd": "2026-10-12"
